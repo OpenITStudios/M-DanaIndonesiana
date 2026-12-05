@@ -85,7 +85,9 @@ Untuk kesalahan: **Expected → Observed/source witness → First wrong owner �
 
 Efisiensi dinilai dengan **cost to accepted result**: pekerjaan selesai secara benar dengan konteks, tool work, retry, pengulangan dan koreksi minimal. Jumlah karakter atau panggilan tool hanyalah proxy, bukan ukuran kualitas agent. Jangan menurunkan kualitas demi prompt pendek. Status SOURCE_AUTHORED, TEST_NOT_EXECUTED dan AGENT_EFFECTIVENESS_NOT_MEASURED tetap berlaku bila tidak ada bukti pengujian independen.
 
-## 7. Engineering lenses: bersyarat, bukan delapan executor
+## 7. Referensi metode, bukan executor
+
+Pemilihan metode aktif mengikuti [registry bersama](../../.agent-standard/methods.json) dan [engineering policy](../../.agent-standard/core/engineering-and-review-methods.md). Minimal Complete Solution menjadi baseline material; Evidence-led Analysis dan Adaptive Optimization bersyarat. Tabel berikut adalah referensi pola dan batas domain, bukan delapan metode aktif atau routing tambahan.
 
 | Lens | Trigger | Hasil yang dipakai |
 |---|---|---|

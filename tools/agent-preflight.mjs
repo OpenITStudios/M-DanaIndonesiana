@@ -4,7 +4,7 @@ export const PRIMARY_SKILLS=Object.freeze(["finance-reporting","grant-administra
   "creative-documentation","evidence-audit","regulatory-applicability",
   "creative-production","dissemination-rights"]);
 export const SHARED_GOVERNANCE_SKILLS=Object.freeze([
-  "oits-agent-quality-review","oits-development-brief","oits-repository-audit"]);
+  "oits-developing","oits-design"]);
 const MODES=new Set(["INSPECT","SYSTEM_DEVELOPMENT","PROJECT_EXECUTION","VALIDATION","MAINTENANCE"]);
 const ACTIONS=new Set(["read_repo","write_repo","read_private","write_private",
   "external_submit","approve_external","disburse","release"]);

@@ -14,7 +14,7 @@
 
 ## Existing domain routing (must remain)
 - Preserve the existing **seven domain Skills**: `finance-reporting`, `grant-administration`, `creative-documentation`, `evidence-audit`, `regulatory-applicability`, `creative-production`, and `dissemination-rights`. `procurement` remains a subdomain, **not** an eighth primary Skill.
-- The three `oits-*` Skills are separate shared **governance/review/brief** procedures; they are not production/evidence owners and are not added to the domain Skill decision oracle. Domain output must follow `docs/skills/README.md`, `kits/dana-indonesiana/OPERATING-CONTRACT.md`, the appropriate module and current source authority.
+- The shared `oits-developing` and `oits-design` Skills are conditional fallback owners when no sufficient domain procedure exists; they are not production/evidence owners and are not added to the domain Skill decision oracle. Domain output must follow `docs/skills/README.md`, `kits/dana-indonesiana/OPERATING-CONTRACT.md`, the appropriate module and current source authority.
 - Active modes remain INSPECT, SYSTEM DEVELOPMENT, PROJECT EXECUTION, VALIDATION and MAINTENANCE; these are local semantic names resolved beneath shared user permission and source-only host boundaries.
 - Use `SECURITY.md`, `docs/foundation/02-source-authority.md` and `CONTEXT.md` for privacy, legal version/provenance and continuation. Missing evidence is UNKNOWN/NEEDS_REVIEW, not an invitation to invent.
 
